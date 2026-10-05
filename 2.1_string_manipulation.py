@@ -31,3 +31,18 @@ DELIVERABLE
 
 
 # Your code below
+
+
+sentence = input("Enter a sentence: ")
+#Changes all letters to capital letters.
+print(sentence.upper())
+
+# Changes all letters to lowercase letters
+print(sentence.lower())
+
+# Removes spaces from the beginning and end.
+print(sentence.strip())
+
+# Changes spaces into another character.
+
+print(sentence.replace(" ", "-"))

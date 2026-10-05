@@ -33,9 +33,13 @@ DELIVERABLE
 
 
 # Your code below
+
+# storing values in variables
 name = input("Enter your name:")
 age = input("Enter your age:")
 
+
+# using the print function
 print("Name is:", name)
 print("Age is:", age)
 

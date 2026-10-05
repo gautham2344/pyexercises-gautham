@@ -25,10 +25,31 @@ DELIVERABLE
     This file, with your comments and your code.
 """
 
-# 1. In:
-# 2. Process:
-# 3. Out:
-# 4. My four orders, and which ones modify the original:
+# 1. In: A list of items from Exercise 4.0.
+# 2. Process: The program displays the list in four different orders without changing the original list.
+# 3. Out: The list in four different orders, followed by the original list.
+# 4. My four orders, and which ones modify the original: Alphabetical order: does not modify the original.
+#    Reverse alphabetical order: does not modify the original.
+#    Reversed order: does not modify the original.
+#    Sorted order: creates a copy so the original is not changed.
 
 
 # Your code below
+items = ["apple", "banana", "orange", "grape"]
+
+# Alphabetical order
+print("Alphabetical:", sorted(items))
+
+# Reverse alphabetical order
+print("Reverse alphabetical:", sorted(items, reverse=True))
+
+# Reversed order
+print("Reversed:", list(reversed(items)))
+
+# Sorted order using a copy
+new_items = items.copy()
+new_items.sort()
+print("Sorted:", new_items)
+
+# Check that the original list has not changed
+print("Original list:", items)

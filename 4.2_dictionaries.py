@@ -23,30 +23,41 @@ DELIVERABLE
     This file, with your comments and your code.
 """
 
-# 1. In:
-# 2. Process:
-# 3. Out:
-# 4. My object, my five fields, and why those:
+# 1. In: Information about a person.
+# 2. Process:The program reads information, changes the age, removes the city,
+#    and checks if a field exists.
+# 3. Out:The person's information after the changes.
+# 4. My object, my five fields, and why those:My object is a person.
+#    Name: to identify the person.
+#    Age: to know the person's age.
+#    City: to know where the person lives.
+#    Role: to know their job.
+#    Department: to know which department they work in.
 
 
 # Your code below
-person ={
-    "name": "Alice",
+person = {
+    "name": "Emma",
     "age": 30,
-    "city": "New York"
+    "city": "New York",
+    "role": "Doctor",
+    "email": "alice@email.com"
 }
+
+# Reading information
 print("Name:", person["name"])
-print("Age: ", person["age"])
-print("City: ", person["city"])
+print("Age:", person["age"])
+print("City:", person["city"])
 
-#adding a key value inside a dictionary
-person["role"] = "Engineer"
+# Changing information
+person["age"] = 31
 
+# Removing information
+person.pop("city")
 
-#removing a key value from
+# Checking for a field that does not exist
+print("Phone:", person.get("phone", "Phone does not exist"))
 
-removed_city = person.pop("city")
-
-print("City removed", removed_city)
-
-print("Dictionary after removing the city:", )
+# Displaying every field and value
+for key in person:
+    print(key, ":", person[key])

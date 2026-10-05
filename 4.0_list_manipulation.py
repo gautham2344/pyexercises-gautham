@@ -26,26 +26,24 @@ DELIVERABLE
     This file, with your comments and your code.
 """
 
-# 1. In:
-# 2. Process:
-# 3. Out:
+# 1. In:A list of eight numbers.
+# 2. Process: The program displays the list, selects one number, sorts the list, and removes the last number.
+# 3. Out:  The original list, one selected number, the sorted list, and the list after removing the last number.
 # 4. What my list is about, and what I computed from it:
-
+# My list is about eight numbers. I selected one number from the list, sorted the numbers, and removed the last number.
 
 # Your code below
-list1 = [5,6,7,8,1,2,3,4]
+list1 = [5, 6, 7, 8, 1, 2, 3, 4]
 
 print(list1)
-num = list1[5]
 
+num = list1[5]
 print(num)
 
-#sorting the list
-sorted_list = list1.sort()
-
+# Sorting the list
+list1.sort()
 print("The sorted list is:", list1)
 
-# removing the last number from the list
-list1.pop()
-
-print("The last number removed is :", list1)
+# Computing the total
+total = sum(list1)
+print("The total is:", total)
