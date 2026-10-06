@@ -24,10 +24,14 @@ DELIVERABLE
     This file, with your comments and your code.
 """
 
-# 1. In:
-# 2. Process:
-# 3. Out:
+# 1. In:  A sentence entered by the user.
+# 2. Process: The program applies four different transformations to the sentence.
+# 3. Out: The program displays four transformed versions of the sentence.
 # 4. My four transformations, and when each is useful:
+# upper() - Changes all letters to uppercase, useful for making text stand out.
+# lower() - Changes all letters to lowercase, useful for standardizing text.
+# strip() - Removes spaces from the beginning and end, useful for cleaning text.
+# replace() - Replaces spaces with another character, useful for changing the format of text.
 
 
 # Your code below

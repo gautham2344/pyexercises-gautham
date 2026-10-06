@@ -24,34 +24,22 @@ DELIVERABLE
     This file, with your comments and your code.
 """
 
-# 1. In:
-# 2. Process:
-# 3. Out:
-# 4. What I compute for each item, and why it is worth showing:
+# 1. In: A list of names goes in.
+# 2. Process: The program uses a for loop to go through each name in the list.
+# 3. Out: The program prints each name, its position, and the length of the name.
+# 4. What I compute for each item, and why it is worth showing:  I computed the length of each name. The reader learns the position of each name in the list and how many letters are in the name.
+
 
 
 # Your code below
-print("Name")
-print("Name")
-print("Name")
-print("Name")
-print("Name")
-
 
 #   using for loop
-print("With loop")
+list_names = ["Harry", "Tony", "Henry", "Johnathan"]
 
-for i in range(1,5):
-    print("Name")
+print("Names and their information")
 
-    list_names = ["Harry", "Tony", "Henry", "Johnathan"]
-
-    print(list_names[0])
-    print(list_names[1])
-    print(list_names[2])
-    print(list_names[3])
-
-print("With for loop")
+position = 0
 
 for name in list_names:
-    print(name)
+    print(name, "is at position", position, "and has", len(name), "letters")
+    position = position + 1

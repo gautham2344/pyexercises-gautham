@@ -28,27 +28,34 @@ DELIVERABLE
     This file, with your comments and your code.
 """
 
-# 1. In:
-# 2. Process:
-# 3. Out:
-# 4. My stop condition, my attempt limit, my summary:
+# 1. In: The user enters an answer.
+# 2. Process: The program keeps asking the user until they enter "yes" or the maximum number of attempts is reached.
+# 3. Out:The program displays a summary of how many attempts were made.
+# 4. My stop condition, my attempt limit, my summary :The loop stops when the user enters "yes".
+# The maximum number of attempts is 5.
+# The summary shows how many attempts were made.
 
 
 # Your code below
-#counter = 4
-#while counter<5:
-
-#while True:
-#    choice = input("Do you want to continue forward: y/n")
-
-#    if choice.lower() == "n":
-#        print("Exiting the loop")
-#    elif choice.lower() == "y":
-#        print("Continuing..")
-#    else:
-#        print("Invalid Choice")
-
 count = 0
-while count < 5:
-    print("Iteration", count + 1)
+answer = ""
+
+# Keep asking until the user says yes or 5 attempts are reached
+
+while count < 5 and answer != "yes":
+    answer = input("Do you want to continue? ")
+
+    answer = answer.strip().lower()
+
     count += 1
+
+# Show the number of attempts made
+
+print("You made", count, "attempts.")
+
+# Check why the loop stopped
+
+if answer == "yes":
+    print("You entered yes. The loop stopped.")
+else:
+    print("You reached the maximum number of attempts.")
